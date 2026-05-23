@@ -1,0 +1,6 @@
+node_modules/
+venv
+server/.env
+/.gitlab-ci.yml.bkp
+.gitlab-ci.yml
+server/__pycache__/
